@@ -1,0 +1,29 @@
+{
+  "stage": "dev",
+  "domain": "advrajeshgaikwad.in",
+  "approval": {
+    "advocateApprovedOn": "",
+    "bciReference": "",
+    "bciApprovedOn": ""
+  },
+  "features": {
+    "enquiryForm": false,
+    "enquiryEndpoint": "",
+    "enquiryFormClearedOn": ""
+  },
+  "profile": {
+    "name": "Rajesh Gaikwad",
+    "nameMarathi": "राजेश गायकवाड",
+    "nameConfirmed": false,
+    "address": "",
+    "telephone": "",
+    "email": "",
+    "enrolmentNumber": "",
+    "enrolmentDate": "",
+    "originalBarCouncil": "",
+    "currentBarCouncil": "",
+    "barAssociations": [],
+    "qualifications": [],
+    "areasOfPractice": []
+  }
+}
